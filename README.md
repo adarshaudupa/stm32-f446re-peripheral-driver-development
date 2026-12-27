@@ -52,6 +52,15 @@ STM32F446RETX_FLASH.ld
 4. Build: **Project** → **Build All** (`Ctrl+B`).
 5. Flash & run: **Run** → **Run** (`Ctrl+F11`) or **Debug** (`F11`).
 
+
+## Hardware Verification
+
+<p align="center">
+  <img src="docs/day5-6/GPIO%20mode%20open%20drain%20output%20PA9%20bit%20toggling.jpeg" width="75%" alt="PA9 open-drain GPIO toggling capture" />
+  <br/>
+  <sub>PA9 open-drain output bit toggling verification (from <code>docs/day5-6/</code>)</sub>
+</p>
+
 ## References
 
 - [STM32F446xx Reference Manual (RM0390)](https://www.st.com/resource/en/reference_manual/rm0390-stm32f446xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
